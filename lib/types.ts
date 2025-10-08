@@ -38,6 +38,7 @@ export interface InvoiceItem {
 }
 
 export interface Invoice {
+  _id?: string // MongoDB document ID
   invoiceNumber: string
   date: string
   store: Store
@@ -46,4 +47,6 @@ export interface Invoice {
   subtotal: number
   tax: number
   total: number
+  createdAt?: string
+  updatedAt?: string
 }

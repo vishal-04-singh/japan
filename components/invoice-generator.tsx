@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { InvoiceForm } from "@/components/invoice-form"
@@ -10,22 +10,61 @@ import { Languages } from "lucide-react"
 import type { Invoice } from "@/lib/types"
 import type { Language } from "@/lib/translations"
 import { translations } from "@/lib/translations"
+import PdfDownloadButton from "@/components/pdf-download-button"
+import { api } from "@/lib/api"
 
 export function InvoiceGenerator() {
   const [invoices, setInvoices] = useState<Invoice[]>([])
   const [selectedInvoice, setSelectedInvoice] = useState<Invoice | null>(null)
   const [isCreating, setIsCreating] = useState(false)
   const [language, setLanguage] = useState<Language>("ja")
+  const [lastCreatedInvoice, setLastCreatedInvoice] = useState<Invoice | null>(null)
+  const [loading, setLoading] = useState(true)
 
   const t = translations[language]
+
+  // Load invoices from MongoDB on component mount
+  useEffect(() => {
+    const loadInvoices = async () => {
+      try {
+        const data = await api.getInvoices()
+        setInvoices(data)
+      } catch (error) {
+        console.error('Failed to load invoices:', error)
+      } finally {
+        setLoading(false)
+      }
+    }
+    loadInvoices()
+  }, [])
 
   const toggleLanguage = () => {
     setLanguage(language === "ja" ? "en" : "ja")
   }
 
-  const handleCreateInvoice = (invoice: Invoice) => {
-    setInvoices([...invoices, invoice])
-    setSelectedInvoice(invoice)
+  const handleCreateInvoice = async (invoice: Invoice) => {
+    try {
+      const result = await api.createInvoice(invoice)
+      if (result.success) {
+        const savedInvoice = result.invoice
+        setInvoices([savedInvoice, ...invoices])
+        setSelectedInvoice(savedInvoice)
+        setLastCreatedInvoice(savedInvoice)
+        console.log('Invoice saved successfully')
+      } else {
+        console.error('Failed to save invoice:', result.error)
+        // Still add to local state for user experience
+        setInvoices([invoice, ...invoices])
+        setSelectedInvoice(invoice)
+        setLastCreatedInvoice(invoice)
+      }
+    } catch (error) {
+      console.error('Save invoice error', error)
+      // Still add to local state for user experience
+      setInvoices([invoice, ...invoices])
+      setSelectedInvoice(invoice)
+      setLastCreatedInvoice(invoice)
+    }
     setIsCreating(false)
   }
 
@@ -34,7 +73,20 @@ export function InvoiceGenerator() {
     setIsCreating(false)
   }
 
-  const handleDeleteInvoice = (invoiceNumber: string) => {
+  const handleDeleteInvoice = async (invoiceNumber: string) => {
+    const invoice = invoices.find(inv => inv.invoiceNumber === invoiceNumber)
+    if (!invoice) return
+
+    try {
+      // MongoDB invoices have _id field, but our local invoices might not
+      const invoiceId = (invoice as any)._id || invoice.invoiceNumber
+      await api.deleteInvoice(invoiceId)
+      console.log('Invoice deleted successfully')
+    } catch (error) {
+      console.error('Failed to delete invoice:', error)
+    }
+
+    // Update local state regardless of API result
     setInvoices(invoices.filter((inv) => inv.invoiceNumber !== invoiceNumber))
     if (selectedInvoice?.invoiceNumber === invoiceNumber) {
       setSelectedInvoice(null)
@@ -59,13 +111,19 @@ export function InvoiceGenerator() {
                 {t.newInvoice}
               </Button>
             </div>
-            <InvoiceList
-              invoices={invoices}
-              selectedInvoice={selectedInvoice}
-              onSelect={handleSelectInvoice}
-              onDelete={handleDeleteInvoice}
-              language={language}
-            />
+            {loading ? (
+              <div className="text-center py-8 text-muted-foreground text-sm">
+                Loading invoices...
+              </div>
+            ) : (
+              <InvoiceList
+                invoices={invoices}
+                selectedInvoice={selectedInvoice}
+                onSelect={handleSelectInvoice}
+                onDelete={handleDeleteInvoice}
+                language={language}
+              />
+            )}
           </Card>
         </div>
 
@@ -79,6 +137,13 @@ export function InvoiceGenerator() {
                 </Button>
               </div>
               <InvoiceForm onSubmit={handleCreateInvoice} language={language} />
+
+              {/* After creating an invoice, show Generate + Download controls */}
+              {lastCreatedInvoice && (
+                <div className="mt-4 flex gap-2 justify-end">
+                  <PdfDownloadButton filename={`invoice-${lastCreatedInvoice.invoiceNumber}.pdf`} />
+                </div>
+              )}
             </Card>
           ) : selectedInvoice ? (
             <InvoicePreview invoice={selectedInvoice} language={language} />

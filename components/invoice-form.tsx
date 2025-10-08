@@ -92,11 +92,14 @@ export function InvoiceForm({ onSubmit, language }: InvoiceFormProps) {
               <SelectValue placeholder={t.selectStorePlaceholder} />
             </SelectTrigger>
             <SelectContent>
-              {stores.map((store) => (
-                <SelectItem key={store.id} value={store.id}>
-                  {store.companyName}
-                </SelectItem>
-              ))}
+              {stores.map((store) => {
+                const serialNumber = store.id.replace('store', '').padStart(3, '0');
+                return (
+                  <SelectItem key={store.id} value={store.id}>
+                    #{serialNumber} - {store.companyName}
+                  </SelectItem>
+                );
+              })}
             </SelectContent>
           </Select>
         </div>
@@ -108,11 +111,14 @@ export function InvoiceForm({ onSubmit, language }: InvoiceFormProps) {
               <SelectValue placeholder={t.selectCustomerPlaceholder} />
             </SelectTrigger>
             <SelectContent>
-              {customers.map((customer) => (
-                <SelectItem key={customer.id} value={customer.id}>
-                  {customer.name}
-                </SelectItem>
-              ))}
+              {customers.map((customer) => {
+                const serialNumber = customer.id.replace('customer', '').padStart(3, '0');
+                return (
+                  <SelectItem key={customer.id} value={customer.id}>
+                    #{serialNumber} - {customer.name}
+                  </SelectItem>
+                );
+              })}
             </SelectContent>
           </Select>
         </div>
