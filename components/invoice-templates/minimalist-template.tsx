@@ -99,15 +99,15 @@ export function MinimalistTemplate({ invoice, language }: MinimalistTemplateProp
         <div className="border-t border-gray-300 pt-6 mt-8">
           <div className="flex justify-between items-center">
             <div className="text-sm text-gray-600">
-              <p className="font-semibold mb-1">Payment Terms</p>
-              <p>Net 30 days from invoice date</p>
+              <p className="font-semibold mb-1">支払い条件</p>
+              <p>請求書発行日から30日以内</p>
             </div>
             <div className="text-sm text-gray-600 text-right">
-              <p className="font-semibold mb-1">Questions?</p>
+              <p className="font-semibold mb-1">ご質問はありますか？</p>
               <p>{invoice.store.phone}</p>
             </div>
           </div>
-          <p className="text-xs text-gray-500 text-center mt-6 pt-4 border-t border-gray-200">Thank you for your business. This invoice is generated electronically and is valid without signature.</p>
+          <p className="text-xs text-gray-500 text-center mt-6 pt-4 border-t border-gray-200">ご利用いただきありがとうございます。この請求書は電子的に生成されており、署名なしでも有効です。</p>
         </div>
 
         {/* Invoice Number and Date */}

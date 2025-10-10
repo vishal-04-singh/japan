@@ -22,6 +22,7 @@ import { DotMatrixTemplate } from "./invoice-templates/dotmatrix-template"
 import { LedgerTemplate } from "./invoice-templates/ledger-template"
 import { ReceiptTemplate } from "./invoice-templates/receipt-template"
 import { FormTemplate } from "./invoice-templates/form-template"
+import { SimpleTemplate } from "./invoice-templates/simple-template"
 
 interface InvoicePreviewProps {
   invoice: Invoice
@@ -138,6 +139,8 @@ export function InvoicePreview({ invoice, language }: InvoicePreviewProps) {
         return <DotMatrixTemplate {...templateProps} />
       case "ledger":
         return <LedgerTemplate {...templateProps} />
+      case "simple":
+        return <SimpleTemplate {...templateProps} />
       case "receipt":
         return <ReceiptTemplate {...templateProps} />
       case "form":
