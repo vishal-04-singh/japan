@@ -23,6 +23,7 @@ import { LedgerTemplate } from "./invoice-templates/ledger-template"
 import { ReceiptTemplate } from "./invoice-templates/receipt-template"
 import { FormTemplate } from "./invoice-templates/form-template"
 import { SimpleTemplate } from "./invoice-templates/simple-template"
+import { New6Template } from "./invoice-templates/new2-template"
 
 interface InvoicePreviewProps {
   invoice: Invoice
@@ -145,6 +146,8 @@ export function InvoicePreview({ invoice, language }: InvoicePreviewProps) {
         return <ReceiptTemplate {...templateProps} />
       case "form":
         return <FormTemplate {...templateProps} />
+      case "new2":
+        return <New6Template {...templateProps} />
       default:
         return <MinimalistTemplate {...templateProps} />
     }

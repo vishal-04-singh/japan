@@ -1,32 +1,32 @@
 import type { Store } from "@/lib/types"
 
 export const stores: Store[] = [
-  {
-    id: "store011",
-    companyName: "ドスパラ名古屋・大須店",
-    logo: "./logos/1.svg",
-    address: "〒460-0011 愛知県名古屋市中区大須3丁目−19−15 大須ビル サードウェーブ",
-    phone: "+81522430391",
-    invoiceConfig: {
-      prefix: "",
-      templateStyle: "strict",
-      storeName: "Dosupara Nagoya Osu shop",
-      templateName: "Strict Black & White",
-    },
-  },
-  {
-    id: "store012",
-    companyName: "イオシス 名古屋大須店",
-    logo: "./logos/2.svg",
-    address: "〒460-0011 愛知県名古屋市中区大須3丁目−30−60 大須301 1F",
-    phone: "+81528570096",
-    invoiceConfig: {
-      prefix: "",
-      templateStyle: "vintage",
-      storeName: "Iosys Nagoya Osu shop",
-      templateName: "Vintage Newspaper Style",
-    },
-  },
+  // {
+  //   id: "store011",
+  //   companyName: "ドスパラ名古屋・大須店",
+  //   logo: "./logos/1.svg",
+  //   address: "〒460-0011 愛知県名古屋市中区大須3丁目−19−15 大須ビル サードウェーブ",
+  //   phone: "+81522430391",
+  //   invoiceConfig: {
+  //     prefix: "",
+  //     templateStyle: "strict",
+  //     storeName: "Dosupara Nagoya Osu shop",
+  //     templateName: "Strict Black & White",
+  //   },
+  // },
+  // {
+  //   id: "store012",
+  //   companyName: "イオシス 名古屋大須店",
+  //   logo: "./logos/2.svg",
+  //   address: "〒460-0011 愛知県名古屋市中区大須3丁目−30−60 大須301 1F",
+  //   phone: "+81528570096",
+  //   invoiceConfig: {
+  //     prefix: "",
+  //     templateStyle: "vintage",
+  //     storeName: "Iosys Nagoya Osu shop",
+  //     templateName: "Vintage Newspaper Style",
+  //   },
+  // },
   // {
   //   id: "store013",
   //   companyName: "ビックカメラ 名古屋JRゲートタワー店",
@@ -41,32 +41,46 @@ export const stores: Store[] = [
   //   },
   // },
   
-  {
-    id: "store015",
-    companyName: "パソコン工房 グッドウィル 名古屋大須店",
-    logo: "./logos/5.png",
-    address: "〒460-0011 愛知県名古屋市中区大須3丁目−10−35 MultinaBox 1F",
-    phone: "+81522499888",
-    invoiceConfig: {
-      prefix: "",
-      templateStyle: "ledger",
-      storeName: "Pasocom Kobo Goodwill Nagoya Osu",
-      templateName: "Professional Ledger Style",
-    },
-  },
+  // {
+  //   id: "store015",
+  //   companyName: "パソコン工房 グッドウィル 名古屋大須店",
+  //   logo: "./logos/5.png",
+  //   address: "〒460-0011 愛知県名古屋市中区大須3丁目−10−35 MultinaBox 1F",
+  //   phone: "+81522499888",
+  //   invoiceConfig: {
+  //     prefix: "",
+  //     templateStyle: "ledger",
+  //     storeName: "Pasocom Kobo Goodwill Nagoya Osu",
+  //     templateName: "Professional Ledger Style",
+  //   },
+  // },
+  // {
+  //   id: "store016",
+  //   companyName: "じゃんぱら 名古屋大須店",
+  //   logo: "./logos/6.png",
+  //   address: "〒460-0011 愛知県名古屋市中区大須3丁目23番17号",
+  //   phone: "+81522517123",
+  //   invoiceConfig: {
+  //     prefix: "",
+  //     templateStyle: "receipt",
+  //     storeName: "Janpara",
+  //     templateName: "Receipt Style Format",
+  //   },
+  // },
   {
     id: "store016",
-    companyName: "じゃんぱら 名古屋大須店",
-    logo: "./logos/6.png",
-    address: "〒460-0011 愛知県名古屋市中区大須3丁目23番17号",
-    phone: "+81522517123",
+    companyName: "ピーシーデポ スマートライフ 鹿児島BASE",
+    logo: "./logos/logo.png",
+    address: "〒892-0835 鹿児島市城南町6-8",
+    phone: "+81992196600",
     invoiceConfig: {
       prefix: "",
-      templateStyle: "receipt",
-      storeName: "Janpara",
+      templateStyle: "new2",
+      storeName: "ピーシーデポ スマートライフ 鹿児島BASE",
       templateName: "Receipt Style Format",
     },
   },
+
   
 ]
 
