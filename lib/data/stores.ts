@@ -1,19 +1,19 @@
 import type { Store } from "@/lib/types"
 
 export const stores: Store[] = [
-  // {
-  //   id: "store011",
-  //   companyName: "ドスパラ名古屋・大須店",
-  //   logo: "./logos/1.svg",
-  //   address: "〒460-0011 愛知県名古屋市中区大須3丁目−19−15 大須ビル サードウェーブ",
-  //   phone: "+81522430391",
-  //   invoiceConfig: {
-  //     prefix: "",
-  //     templateStyle: "strict",
-  //     storeName: "Dosupara Nagoya Osu shop",
-  //     templateName: "Strict Black & White",
-  //   },
-  // },
+  {
+    id: "store011",
+    companyName: "ドスパラ名古屋・大須店",
+    logo: "./logos/1.svg",
+    address: "〒460-0011 愛知県名古屋市中区大須3丁目−19−15 大須ビル サードウェーブ",
+    phone: "+81522430391",
+    invoiceConfig: {
+      prefix: "",
+      templateStyle: "strict",
+      storeName: "Dosupara Nagoya Osu shop",
+      templateName: "Strict Black & White",
+    },
+  },
   // {
   //   id: "store012",
   //   companyName: "イオシス 名古屋大須店",
@@ -54,19 +54,19 @@ export const stores: Store[] = [
   //     templateName: "Professional Ledger Style",
   //   },
   // },
-  // {
-  //   id: "store016",
-  //   companyName: "じゃんぱら 名古屋大須店",
-  //   logo: "./logos/6.png",
-  //   address: "〒460-0011 愛知県名古屋市中区大須3丁目23番17号",
-  //   phone: "+81522517123",
-  //   invoiceConfig: {
-  //     prefix: "",
-  //     templateStyle: "receipt",
-  //     storeName: "Janpara",
-  //     templateName: "Receipt Style Format",
-  //   },
-  // },
+  {
+    id: "store016",
+    companyName: "じゃんぱら 名古屋大須店",
+    logo: "./logos/6.png",
+    address: "〒460-0011 愛知県名古屋市中区大須3丁目23番17号",
+    phone: "+81522517123",
+    invoiceConfig: {
+      prefix: "",
+      templateStyle: "receipt",
+      storeName: "Janpara",
+      templateName: "Receipt Style Format",
+    },
+  },
   {
     id: "store016",
     companyName: "ピーシーデポ スマートライフ 鹿児島BASE",
