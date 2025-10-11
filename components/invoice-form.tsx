@@ -2,7 +2,7 @@
 
 import type React from "react"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { Label } from "@/components/ui/label"
 import { Input } from "@/components/ui/input"
@@ -25,6 +25,20 @@ export function InvoiceForm({ onSubmit, language }: InvoiceFormProps) {
   const [selectedCustomer, setSelectedCustomer] = useState("")
   const [invoiceDate, setInvoiceDate] = useState("")
   const [invoiceItems, setInvoiceItems] = useState<InvoiceItem[]>([{ itemId: "", quantity: 1 }])
+
+  const randomDateInRange = (start: string, end: string) => {
+    // start/end in YYYY-MM-DD
+    const startTs = new Date(start + 'T00:00:00').getTime()
+    const endTs = new Date(end + 'T23:59:59').getTime()
+    const randTs = Math.floor(Math.random() * (endTs - startTs + 1)) + startTs
+    const d = new Date(randTs)
+    return d.toISOString().split('T')[0]
+  }
+
+  // Prefill date input with a random date in the requested range on mount
+  useEffect(() => {
+    setInvoiceDate(randomDateInRange('2025-01-01', '2025-08-31'))
+  }, [])
 
   const t = translations[language]
 
@@ -68,9 +82,11 @@ export function InvoiceForm({ onSubmit, language }: InvoiceFormProps) {
     const tax = Math.round(subtotal * 0.1)
     const total = subtotal + tax
 
+
     const invoice: Invoice = {
       invoiceNumber: `${store.invoiceConfig.prefix}${Date.now().toString().slice(-6)}`,
-      date: invoiceDate || new Date().toISOString().split("T")[0],
+      // use user-selected date when provided, otherwise random between 2025-01-01 and 2025-08-31
+      date: invoiceDate || randomDateInRange('2025-01-01', '2025-08-31'),
       store,
       customer,
       items: itemsWithDetails,
