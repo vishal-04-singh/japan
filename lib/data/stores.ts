@@ -80,6 +80,19 @@ export const stores: Store[] = [
       templateName: "Receipt Style Format",
     },
   },
+  {
+    id: "store018",
+    companyName: "8ビット",
+    logo: "./logos/8bit裏透過2.png",
+    address: "〒020-0872 岩手県盛岡市八幡町2-24 グリシン101",
+    phone: "",
+    invoiceConfig: {
+      prefix: "",
+      templateStyle: "new8",
+      storeName: "Edion Namba",
+      templateName: "Executive Style",
+    },
+  }
 
   
 ]
