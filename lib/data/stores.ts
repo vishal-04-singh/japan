@@ -68,7 +68,7 @@ export const stores: Store[] = [
     },
   },
   {
-    id: "store016",
+    id: "store017",
     companyName: "ピーシーデポ スマートライフ 鹿児島BASE",
     logo: "./logos/logo.png",
     address: "〒892-0835 鹿児島市城南町6-8",
