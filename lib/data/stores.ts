@@ -27,19 +27,19 @@ export const stores: Store[] = [
       templateName: "Vintage Newspaper Style",
     },
   },
-  {
-    id: "store013",
-    companyName: "ビックカメラ 名古屋JRゲートタワー店",
-    logo: "./logos/3.png",
-    address: "〒450-6610 愛知県名古屋市中村区名駅1丁目−1−3 JRゲートタワー ９階～１０階",
-    phone: "+81525691111",
-    invoiceConfig: {
-      prefix: "",
-      templateStyle: "grid",
-      storeName: "BicCamera Nagoya JR GATE TOWER Store",
-      templateName: "Professional Grid Layout",
-    },
-  },
+  // {
+  //   id: "store013",
+  //   companyName: "ビックカメラ 名古屋JRゲートタワー店",
+  //   logo: "./logos/3.png",
+  //   address: "〒450-6610 愛知県名古屋市中村区名駅1丁目−1−3 JRゲートタワー ９階～１０階",
+  //   phone: "+81525691111",
+  //   invoiceConfig: {
+  //     prefix: "",
+  //     templateStyle: "grid",
+  //     storeName: "BicCamera Nagoya JR GATE TOWER Store",
+  //     templateName: "Professional Grid Layout",
+  //   },
+  // },
   
   {
     id: "store015",
