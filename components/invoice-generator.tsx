@@ -17,6 +17,7 @@ export function InvoiceGenerator() {
   const [invoices, setInvoices] = useState<Invoice[]>([])
   const [selectedInvoice, setSelectedInvoice] = useState<Invoice | null>(null)
   const [isCreating, setIsCreating] = useState(false)
+  const [createKey, setCreateKey] = useState(0)
   const [language, setLanguage] = useState<Language>("ja")
   const [lastCreatedInvoice, setLastCreatedInvoice] = useState<Invoice | null>(null)
   const [loading, setLoading] = useState(true)
@@ -132,16 +133,29 @@ export function InvoiceGenerator() {
             <Card className="p-6">
               <div className="flex items-center justify-between mb-6">
                 <h2 className="text-xl font-semibold">{t.createNewInvoice}</h2>
-                <Button variant="outline" onClick={() => setIsCreating(false)}>
-                  {t.cancel}
-                </Button>
+                <div className="flex gap-2">
+                  <Button size="sm" onClick={() => { setIsCreating(false) }} variant="outline">
+                    {t.cancel}
+                  </Button>
+                  <Button size="sm" onClick={() => setCreateKey((k) => k + 1)}>
+                    {t.newInvoice}
+                  </Button>
+                </div>
               </div>
-              <InvoiceForm onSubmit={handleCreateInvoice} language={language} />
+              <InvoiceForm onSubmit={handleCreateInvoice} language={language} resetKey={createKey} />
 
               {/* After creating an invoice, show Generate + Download controls */}
               {lastCreatedInvoice && (
                 <div className="mt-4 flex gap-2 justify-end">
-                  <PdfDownloadButton filename={`invoice-${lastCreatedInvoice.invoiceNumber}.pdf`} />
+                  <PdfDownloadButton
+                    filename={`invoice-${lastCreatedInvoice.invoiceNumber}-${lastCreatedInvoice.customer?.id || 'unknown'}.pdf`}
+                  />
+                  {/* Render a hidden/off-screen preview so the PDF generator can find the invoice DOM
+                      (the generator looks for [data-invoice-root="true"]). Rendering off-screen keeps
+                      the UI clean while allowing immediate downloads after creation. */}
+                  <div aria-hidden style={{ position: "absolute", left: "-9999px", top: 0 }}>
+                    <InvoicePreview invoice={lastCreatedInvoice} language={language} />
+                  </div>
                 </div>
               )}
             </Card>

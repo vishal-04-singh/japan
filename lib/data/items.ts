@@ -343,5 +343,776 @@ export const items: Item[] = [
     "price": 1980,
     "unit": "個",
     "taxRate": 0.1
+  },
+  {
+    "id": "item050",
+    "name": "ピクシオ AC&USBタップ コンパクト",
+    "price": 5500,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item051",
+    "name": "ピクシオ グリーンスクリーン クロマキー PXGS1XLW",
+    "price": 24980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item052",
+    "name": "300m 屋外用 CAT6 LANケーブル（リール巻き）",
+    "price": 20800,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item053",
+    "name": "かわいいPixioモニターカバー",
+    "price": 3980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item054",
+    "name": "100m CAT6 LANケーブル（コネクタなし）",
+    "price": 5980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item055",
+    "name": "ディスプレイボード",
+    "price": 1980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item056",
+    "name": "CAT6A 100m 屋外用LANケーブル",
+    "price": 18800,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item057",
+    "name": "楽天 USB 3.1/3.0 ハブ",
+    "price": 4580,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item058",
+    "name": "リストレスト付きマウスパッド",
+    "price": 1000,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item059",
+    "name": "楽天 Type-C - HDMI変換ケーブル",
+    "price": 1249,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item060",
+    "name": "アンドロイド 充電用シリコンUSB-C - Type-C/Type-Aケーブル",
+    "price": 1100,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item061",
+    "name": "アンカーパワーエキスパンド 8-in-1 USB-C PD 10Gbps データハブ（100W USB 電力供給搭載）",
+    "price": 6990,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item062",
+    "name": "USB付きスタイリッシュな電源タップ",
+    "price": 2049,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item063",
+    "name": "本革ラップトップケース（インナーケース付き）",
+    "price": 2280,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item064",
+    "name": "アンカー 310 ヘビーデューティーナイロン USB-C & USB-C ケーブル 2本セット",
+    "price": 1590,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item065",
+    "name": "ASUS ROG Swift OLED PG27UCDM 27インチ 4K OLEDゲーミングモニター",
+    "price": 243853,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item066",
+    "name": "スリム電源タップ",
+    "price": 4680,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item067",
+    "name": "ロジクール MP10 マウスパッド",
+    "price": 1700,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item068",
+    "name": "Anker USB-Cハブ（5-in-1",
+    "price": 2790,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item069",
+    "name": "スタイリッシュで耐衝撃性に優れた15.6インチノートパソコン用ケース",
+    "price": 1780,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item070",
+    "name": "セイバー 240V 電源タップ",
+    "price": 2497,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item071",
+    "name": "ロジクール H111ra ステレオヘッドセット（3.5mm接続、ノイズキャンセリングマイク搭載）",
+    "price": 1710,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item072",
+    "name": "パナソニック ローリングタップ (WH2129WP)",
+    "price": 1999,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item073",
+    "name": "CIO ソフトマグネティックシリコンケーブル",
+    "price": 1850,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item074",
+    "name": "LOE ノートパソコン用磁気 PC プライバシー スクリーン プロテクター",
+    "price": 2940,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item075",
+    "name": "マグネット付き静音USBファン",
+    "price": 3980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item076",
+    "name": "タイプC充電ケーブル",
+    "price": 1080,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item077",
+    "name": "1/2インチセンサー搭載4K HDRウェブカメラ",
+    "price": 16900,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item078",
+    "name": "楽天No.1【MSCIEN】USB電源タップ",
+    "price": 3280,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item079",
+    "name": "青緑色 HDMIスイッチ",
+    "price": 2199,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item080",
+    "name": "Jabra Talk 45 シルバー 片耳 Bluetooth ヘッドセット",
+    "price": 6316,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item081",
+    "name": "BenQ ZOWIE G-SR-SE ROUGE II ゲーミングマウスパッド",
+    "price": 5980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item082",
+    "name": "CalDigit サンダーボルト ステーション 4 [TS4-JP]",
+    "price": 58200,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item083",
+    "name": "HyperX Cloud III ゲーミングヘッドセット",
+    "price": 12980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item084",
+    "name": "UGREEN USB 3.0 ハブ",
+    "price": 999,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item085",
+    "name": "トレイシー ラップトップケース",
+    "price": 3520,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item086",
+    "name": "15.6インチ用軽量ノートパソコンケース/バッグ",
+    "price": 2380,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item087",
+    "name": "送料無料！Eslye ACアダプター",
+    "price": 2799,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item088",
+    "name": "フィッタ電源タップのランキング",
+    "price": 4400,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item089",
+    "name": "USB Type-Cコンセント付き電源タップ",
+    "price": 3980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item090",
+    "name": "LHM15-12互換バッテリー RBC7L / APCRBC139J [2個セット] コネクタ付き",
+    "price": 51000,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item091",
+    "name": "UPS SUA3000RMJ2UB/SMT3000RMJ2U用交換バッテリーキット",
+    "price": 109000,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item092",
+    "name": "PLUGO コードリール",
+    "price": 3980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item093",
+    "name": "ARTISAN NINJA FX Zero ゲーミングマウスパッド",
+    "price": 3380,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item094",
+    "name": "キオクシア |キオクシア EXCERIA SATA SSDシリーズ",
+    "price": 4780,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item095",
+    "name": "6口電源タップ",
+    "price": 2480,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item096",
+    "name": "MOFT MacBookケース",
+    "price": 8980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item097",
+    "name": "Anker USB-C 2-in-1 カードリーダー [SDXC対応]",
+    "price": 1590,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item098",
+    "name": "通常のUSBハブ",
+    "price": 3480,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item099",
+    "name": "Nimaso Type-Cケーブル",
+    "price": 1399,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item100",
+    "name": "楽天 マグネット式電源タップ",
+    "price": 1780,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item101",
+    "name": "MOTTERU ソフモ ソフトタッチ結束バンド",
+    "price": 1480,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item102",
+    "name": "ロジクール H340ra ステレオヘッドセット（USB接続）",
+    "price": 3140,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item103",
+    "name": "オムロン ソーシアルソリューションズ 交換用バッテリパック（BY35S/50S用）BYB50S",
+    "price": 12500,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item104",
+    "name": "USB付き電源タップ延長コード",
+    "price": 2896,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item105",
+    "name": "Anker PowerLine III Flow USB-C & USB-Cケーブル",
+    "price": 2990,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item106",
+    "name": "Anker 332 USB-Cハブ（5-in-1）、100W USB PD対応",
+    "price": 3690,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item107",
+    "name": "バッファロー LXW10G8 10Gbps 8ポート スイッチングハブ（スマート冷却ファン搭載）",
+    "price": 40755,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item108",
+    "name": "EMEET USBヘッドセット（マイク付き）",
+    "price": 2999,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item109",
+    "name": "SAYBOUR 電源タップ延長コード",
+    "price": 2197,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item110",
+    "name": "Anker充電ステーション（9-in-1",
+    "price": 6990,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item111",
+    "name": "ロジクール ウェブカメラ C922n フルHD 1080P 三脚付き",
+    "price": 11400,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item112",
+    "name": "HDMIエクステンダー",
+    "price": 39960,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item113",
+    "name": "Bit Trade One | USBケーブルチェッカー3（ブラック）ADUSBCIM3",
+    "price": 9422,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item114",
+    "name": "360°超強力保護PCバッグ/ラップトップケース/スリーブ 13インチ用",
+    "price": 1980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item115",
+    "name": "Type-C USB-C HDMIアダプター",
+    "price": 1500,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item116",
+    "name": "アルミマウスパッドMINI - 高級",
+    "price": 1189,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item117",
+    "name": "ロジクール G XL ゲーミングマウスパッド G840r",
+    "price": 5300,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item118",
+    "name": "延長コード電源タップ",
+    "price": 1000,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item119",
+    "name": "NIMASO USB Type-Cケーブル",
+    "price": 1099,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item120",
+    "name": "USB-C - Lightning Micro USB 磁気アダプタ（磁気アダプタ付き）",
+    "price": 500,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item121",
+    "name": "LOE スリム マグネット式 PC プライバシー スクリーン プロテクター（ノートパソコン用）",
+    "price": 3690,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item122",
+    "name": "iPhone 17シリーズ用Type-C急速充電ケーブル 3-in-2 USB-C - USB-C 引き込み式USBケーブル",
+    "price": 1880,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item123",
+    "name": "電源バッグ 13 インチおよび 16 インチ ノートパソコン用バッグ (Apple MacBook Air 13.6 インチおよび 15.3 インチ ノートパソコン用)",
+    "price": 2260,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item124",
+    "name": "Anker Prime ドッキングステーション (14-in-1)",
+    "price": 29990,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item125",
+    "name": "ロジクール ウェブカメラ C270nda ブラック HD 720P ウェブカメラ ストリーミング コンパクト シンプルデザイン ウェブ会議用ウェブカメラ",
+    "price": 2660,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item126",
+    "name": "Anker 525 充電ステーション（USBタップ）",
+    "price": 6990,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item127",
+    "name": "パナソニック Let's Note CF-FV用プライバシーフィルター",
+    "price": 2990,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item128",
+    "name": "USB付き電源タップ",
+    "price": 2497,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item129",
+    "name": "LANケーブル延長",
+    "price": 750,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item130",
+    "name": "ロジクール MX BRIO 700 C1100 ウェブカメラ",
+    "price": 30000,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item131",
+    "name": "シュナイダーエレクトリックジャパン APC 無停電電源装置 UPS ラインインタラクティブ 正弦波 RSシリーズ 400VA/550VA/1000VA/1200VA",
+    "price": 17380,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item132",
+    "name": "2m 2ピン 4口 USB電源タップ（個別スイッチ付き）",
+    "price": 3280,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item133",
+    "name": "UGREEN USB C ハブ",
+    "price": 7992,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item134",
+    "name": "ロジクール H390r ステレオヘッドセット（USB接続）",
+    "price": 3800,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item135",
+    "name": "CIO マグネットケーブル USB Type-C マグネット充電ケーブル",
+    "price": 1980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item136",
+    "name": "HyperX QuadCast USBコンデンサーマイク 4P5P6AA",
+    "price": 16500,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item137",
+    "name": "キッズワイヤレスヘッドホン",
+    "price": 3290,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item138",
+    "name": "HyperX QuadCast S USBコンデンサーマイク（4P5P7AAブラック）",
+    "price": 21300,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item139",
+    "name": "UGREEN USB C ハブ",
+    "price": 1999,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item140",
+    "name": "23.8インチ用ユニバーサル磁気スクリーン保護フィルター",
+    "price": 5390,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item141",
+    "name": "Anker 547 USB-Cハブ（7-in-2",
+    "price": 6990,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item142",
+    "name": "楽天 13インチノートパソコンケース",
+    "price": 2299,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item143",
+    "name": "Anker 564 USB-Cドッキングステーション（10-in-1",
+    "price": 31990,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item144",
+    "name": "2ウェイラップトップケースショルダーバッグ",
+    "price": 2980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item145",
+    "name": "16K ウルトラ HD ディスプレイポート 2.1 ケーブル",
+    "price": 1000,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item146",
+    "name": "タコ足付き楽天タワー電源タップ",
+    "price": 4980,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item147",
+    "name": "楽天のコンピューターケース",
+    "price": 1680,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item148",
+    "name": "DVERG×BRID USBブランケット",
+    "price": 4928,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item149",
+    "name": "CIO マグネット式シリコンケーブル 取り外し可能なUSB Type-C充電ケーブル iPhone 15およびAndroid用",
+    "price": 1100,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item150",
+    "name": "APC Smart-UPS 500 LCD 100V SMT500J E",
+    "price": 32800,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item151",
+    "name": "WP1236W（産業用鉛蓄電池）[サイクルバッテリー]",
+    "price": 3180,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item152",
+    "name": "ARTISAN NINJA FX 飛燕飛燕 ゲーミングマウスパッド",
+    "price": 3380,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item153",
+    "name": "オムロン BYB50S [交換用バッテリパック（BY35S/50S用）]",
+    "price": 12800,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item154",
+    "name": "Type-C PD 67W ノートパソコン充電器 MacBook Pro/Lenovo用 交換用充電器 急速充電対応 [GaN+ (窒化ガリウム) テクノロジー]",
+    "price": 2999,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item155",
+    "name": "QISI USB延長ケーブル",
+    "price": 480,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item156",
+    "name": "TP-Link Tapo C211 Wi-Fi監視カメラ（1080pナイトビジョン搭載）",
+    "price": 3619,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item157",
+    "name": "2-in-1 スタンドマウント型ノートパソコンケース 11-16インチ Apple MacBook Air (13.6インチ",
+    "price": 3160,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item158",
+    "name": "楽天 13.3インチ 16:9 スクリーンプライバシーフィルター（PC用）",
+    "price": 2990,
+    "unit": "個",
+    "taxRate": 0.1
+  },
+  {
+    "id": "item159",
+    "name": "エプソン ガーメントプリンター SC-F2000R / F2150 インクカートリッジ",
+    "price": 27027,
+    "unit": "個",
+    "taxRate": 0.1
   }
+    
 ]

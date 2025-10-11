@@ -18,10 +18,12 @@ import { translations } from "@/lib/translations"
 interface InvoiceFormProps {
   onSubmit: (invoice: Invoice) => void
   language: Language
+  // resetKey increments to force the form to re-randomize its fields
+  resetKey?: number
 }
 
-export function InvoiceForm({ onSubmit, language }: InvoiceFormProps) {
-  const [selectedStore, setSelectedStore] = useState("")
+export function InvoiceForm({ onSubmit, language, resetKey }: InvoiceFormProps) {
+  const [selectedStore, setSelectedStore] = useState("store002")
   const [selectedCustomer, setSelectedCustomer] = useState("")
   const [invoiceDate, setInvoiceDate] = useState("")
   const [invoiceItems, setInvoiceItems] = useState<InvoiceItem[]>([{ itemId: "", quantity: 1 }])
@@ -38,7 +40,40 @@ export function InvoiceForm({ onSubmit, language }: InvoiceFormProps) {
   // Prefill date input with a random date in the requested range on mount
   useEffect(() => {
     setInvoiceDate(randomDateInRange('2025-01-01', '2025-08-31'))
-  }, [])
+  }, [resetKey])
+
+  // Prefill the items list with a random selection of items and random quantities
+  useEffect(() => {
+    const randomizeItems = () => {
+      const maxItems = 4
+      const minItems = 2
+      const count = Math.floor(Math.random() * (maxItems - minItems + 1)) + minItems
+
+      // Copy item ids to pick from
+      const pool = items.map((i) => i.id)
+
+      const pickRandom = (arr: string[]) => arr[Math.floor(Math.random() * arr.length)]
+
+      const selected: InvoiceItem[] = []
+      for (let i = 0; i < count; i++) {
+        let id = pickRandom(pool)
+        const tries = 5
+        let attempt = 2
+        while (selected.some((s) => s.itemId === id) && attempt < tries) {
+          id = pickRandom(pool)
+          attempt++
+        }
+
+        const quantity = Math.floor(Math.random() * 5) + 1 // quantity 1..5
+
+        selected.push({ itemId: id, quantity })
+      }
+
+      setInvoiceItems(selected)
+    }
+
+    randomizeItems()
+  }, [resetKey])
 
   const t = translations[language]
 
