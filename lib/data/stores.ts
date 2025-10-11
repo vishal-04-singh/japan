@@ -2,33 +2,71 @@ import type { Store } from "@/lib/types"
 
 export const stores: Store[] = [
   {
-    id: "store001",
-    companyName: "ソフマップ なんば店",
+    id: "store011",
+    companyName: "ドスパラ名古屋・大須店",
     logo: "./logos/1.svg",
-    address: "3 Chome-6-18 Nipponbashi, Naniwa Ward, Osaka, 556-0005, Japan",
-    phone: "+81 0077789888",
+    address: "〒460-0011 愛知県名古屋市中区大須3丁目−19−15 大須ビル サードウェーブ",
+    phone: "+81522430391",
     invoiceConfig: {
       prefix: "",
-      templateStyle: "minimalist",
-      storeName: "Sofmap Namba",
-      templateName: "Minimalist Clean",
+      templateStyle: "strict",
+      storeName: "Dosupara Nagoya Osu shop",
+      templateName: "Strict Black & White",
     },
   },
   {
-    id: "store002",
-    companyName: "パソコン工房 秋葉原本店",
+    id: "store012",
+    companyName: "イオシス 名古屋大須店",
     logo: "./logos/2.svg",
-    address: "Japan, 〒101-0021 Tokyo, Chiyoda City, Sotokanda, 3 Chome−14−10 秋葉原HFビル 1F",
-    phone: "+81352097330",
+    address: "〒460-0011 愛知県名古屋市中区大須3丁目−30−60 大須301 1F",
+    phone: "+81528570096",
     invoiceConfig: {
       prefix: "",
-      templateStyle: "simple",
-      storeName: "Simple Store",
-      templateName: "Simple Clean",
+      templateStyle: "vintage",
+      storeName: "Iosys Nagoya Osu shop",
+      templateName: "Vintage Newspaper Style",
+    },
+  },
+  {
+    id: "store013",
+    companyName: "ビックカメラ 名古屋JRゲートタワー店",
+    logo: "./logos/3.png",
+    address: "〒450-6610 愛知県名古屋市中村区名駅1丁目−1−3 JRゲートタワー ９階～１０階",
+    phone: "+81525691111",
+    invoiceConfig: {
+      prefix: "",
+      templateStyle: "grid",
+      storeName: "BicCamera Nagoya JR GATE TOWER Store",
+      templateName: "Professional Grid Layout",
     },
   },
   
-  
+  {
+    id: "store015",
+    companyName: "パソコン工房 グッドウィル 名古屋大須店",
+    logo: "./logos/5.png",
+    address: "〒460-0011 愛知県名古屋市中区大須3丁目−10−35 MultinaBox 1F",
+    phone: "+81522499888",
+    invoiceConfig: {
+      prefix: "",
+      templateStyle: "ledger",
+      storeName: "Pasocom Kobo Goodwill Nagoya Osu",
+      templateName: "Professional Ledger Style",
+    },
+  },
+  {
+    id: "store016",
+    companyName: "じゃんぱら 名古屋大須店",
+    logo: "./logos/6.png",
+    address: "〒460-0011 愛知県名古屋市中区大須3丁目23番17号",
+    phone: "+81522517123",
+    invoiceConfig: {
+      prefix: "",
+      templateStyle: "receipt",
+      storeName: "Janpara",
+      templateName: "Receipt Style Format",
+    },
+  },
   
 ]
 
